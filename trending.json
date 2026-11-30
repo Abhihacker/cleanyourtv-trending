@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "services": [
   {
    "name": "Netflix",
@@ -12,14 +12,14 @@
      "link": "https://www.netflix.com/title/82647423"
     },
     {
-     "title": "Steps",
-     "poster": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-     "tmdb": "movie/1595124",
-     "link": "https://www.netflix.com/title/81212809"
+     "title": "The Hunchback, Soul of Paris",
+     "poster": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+     "tmdb": "movie/1480665",
+     "link": "https://www.netflix.com/title/82013434"
     },
     {
      "title": "The Mosquito Bowl",
-     "poster": "/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+     "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
      "tmdb": "movie/1458300",
      "link": "https://www.netflix.com/title/81661161"
     }
@@ -54,10 +54,10 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "VisionQuest",
-     "poster": "/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-     "tmdb": "tv/213375",
-     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
+     "title": "MobLand",
+     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+     "tmdb": "tv/247718",
+     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
     },
     {
      "title": "Yellowjackets",
@@ -65,9 +65,10 @@
      "tmdb": "tv/117488"
     },
     {
-     "title": "Tulsa King",
-     "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-     "tmdb": "tv/153312"
+     "title": "VisionQuest",
+     "poster": "/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+     "tmdb": "tv/213375",
+     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
     }
    ]
   }
