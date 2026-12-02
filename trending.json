@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "services": [
   {
    "name": "Netflix",
@@ -13,7 +13,7 @@
     },
     {
      "title": "The Hunchback, Soul of Paris",
-     "poster": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+     "poster": "/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
      "tmdb": "movie/1480665",
      "link": "https://www.netflix.com/title/82013434"
     },
@@ -54,20 +54,19 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "MobLand",
-     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-     "tmdb": "tv/247718",
-     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
+     "title": "Percy Jackson and the Olympians",
+     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+     "tmdb": "tv/103540"
     },
     {
-     "title": "Tulsa King",
-     "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-     "tmdb": "tv/153312"
+     "title": "The Simpsons",
+     "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+     "tmdb": "tv/456"
     },
     {
-     "title": "DIG",
-     "poster": "/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-     "tmdb": "tv/290826"
+     "title": "Marshals",
+     "poster": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+     "tmdb": "tv/290856"
     }
    ]
   }
