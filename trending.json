@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "services": [
   {
    "name": "Netflix",
@@ -12,16 +12,16 @@
      "link": "https://www.netflix.com/title/82647423"
     },
     {
+     "title": "Trinity",
+     "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+     "tmdb": "tv/294607",
+     "link": "https://www.netflix.com/title/81696435"
+    },
+    {
      "title": "The Hunchback, Soul of Paris",
      "poster": "/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
      "tmdb": "movie/1480665",
      "link": "https://www.netflix.com/title/82013434"
-    },
-    {
-     "title": "The Mosquito Bowl",
-     "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-     "tmdb": "movie/1458300",
-     "link": "https://www.netflix.com/title/81661161"
     }
    ]
   },
@@ -54,19 +54,22 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "Percy Jackson and the Olympians",
-     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-     "tmdb": "tv/103540"
+     "title": "Obsession",
+     "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+     "tmdb": "movie/1339713",
+     "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
     },
     {
-     "title": "The Simpsons",
-     "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-     "tmdb": "tv/456"
+     "title": "VisionQuest",
+     "poster": "/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+     "tmdb": "tv/213375",
+     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
     },
     {
-     "title": "Marshals",
-     "poster": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-     "tmdb": "tv/290856"
+     "title": "MobLand",
+     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+     "tmdb": "tv/247718",
+     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
     }
    ]
   }
