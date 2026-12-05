@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "services": [
   {
    "name": "Netflix",
    "pkg": "com.netflix.ninja",
    "items": [
+    {
+     "title": "The Gallerist",
+     "poster": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+     "tmdb": "movie/1379537",
+     "link": "https://www.netflix.com/title/82004845"
+    },
     {
      "title": "Spider-Man: Brand New Day",
      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -16,12 +22,6 @@
      "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
      "tmdb": "tv/294607",
      "link": "https://www.netflix.com/title/81696435"
-    },
-    {
-     "title": "The Hunchback, Soul of Paris",
-     "poster": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-     "tmdb": "movie/1480665",
-     "link": "https://www.netflix.com/title/82013434"
     }
    ]
   },
@@ -42,10 +42,10 @@
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0e966bc5-aa69-4ee8-a6e1-ee97f3c1dc5c"
     },
     {
-     "title": "The Lord of the Rings: The Rings of Power",
-     "poster": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-     "tmdb": "tv/84773",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eedf35c9-fa32-4c9f-8516-bfa78ab759de"
+     "title": "Dexter: Resurrection",
+     "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+     "tmdb": "tv/259909",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8500885e-a8bf-420a-bb55-eb33708aacee"
     }
    ]
   },
@@ -54,10 +54,10 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "MobLand",
-     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-     "tmdb": "tv/247718",
-     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
+     "title": "Obsession",
+     "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+     "tmdb": "movie/1339713",
+     "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
     },
     {
      "title": "Tulsa King",
@@ -65,10 +65,9 @@
      "tmdb": "tv/153312"
     },
     {
-     "title": "Scrubs",
-     "poster": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
-     "tmdb": "tv/295778",
-     "link": "https://www.hotstar.com/in/shows/scrubs/1271526269"
+     "title": "Percy Jackson and the Olympians",
+     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+     "tmdb": "tv/103540"
     }
    ]
   }
