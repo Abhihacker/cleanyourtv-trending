@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "services": [
   {
    "name": "Netflix",
    "pkg": "com.netflix.ninja",
    "items": [
     {
-     "title": "The Gallerist",
-     "poster": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-     "tmdb": "movie/1379537",
-     "link": "https://www.netflix.com/title/82004845"
-    },
-    {
      "title": "Spider-Man: Brand New Day",
      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
      "tmdb": "movie/969681",
      "link": "https://www.netflix.com/title/82647423"
+    },
+    {
+     "title": "The Gallerist",
+     "poster": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+     "tmdb": "movie/1379537",
+     "link": "https://www.netflix.com/title/82004845"
     },
     {
      "title": "Trinity",
@@ -54,20 +54,21 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "Obsession",
-     "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-     "tmdb": "movie/1339713",
-     "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
-    },
-    {
      "title": "Tulsa King",
      "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
      "tmdb": "tv/153312"
     },
     {
-     "title": "Percy Jackson and the Olympians",
-     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-     "tmdb": "tv/103540"
+     "title": "VisionQuest",
+     "poster": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+     "tmdb": "tv/213375",
+     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
+    },
+    {
+     "title": "MobLand",
+     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+     "tmdb": "tv/247718",
+     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
     }
    ]
   }
