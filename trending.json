@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "services": [
   {
    "name": "Netflix",
@@ -54,21 +54,20 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
+     "title": "Obsession",
+     "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+     "tmdb": "movie/1339713",
+     "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
+    },
+    {
      "title": "Tulsa King",
      "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
      "tmdb": "tv/153312"
     },
     {
-     "title": "VisionQuest",
-     "poster": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-     "tmdb": "tv/213375",
-     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
-    },
-    {
-     "title": "MobLand",
-     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-     "tmdb": "tv/247718",
-     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
+     "title": "Percy Jackson and the Olympians",
+     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+     "tmdb": "tv/103540"
     }
    ]
   }
