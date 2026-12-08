@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "services": [
   {
    "name": "Netflix",
@@ -36,16 +36,16 @@
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
     },
     {
+     "title": "Signal",
+     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+     "tmdb": "tv/64840",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ff60e59-7b3d-4f49-abd0-e8d94cda8959"
+    },
+    {
      "title": "Blade Runner 2099",
      "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
      "tmdb": "tv/171802",
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0e966bc5-aa69-4ee8-a6e1-ee97f3c1dc5c"
-    },
-    {
-     "title": "Dexter: Resurrection",
-     "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-     "tmdb": "tv/259909",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8500885e-a8bf-420a-bb55-eb33708aacee"
     }
    ]
   },
@@ -60,14 +60,15 @@
      "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
     },
     {
+     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+     "poster": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+     "tmdb": "movie/1519780",
+     "link": "https://www.hotstar.com/in/movies/diary-of-a-wimpy-kid-christmas-the-getaway/1271728684"
+    },
+    {
      "title": "Tulsa King",
      "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
      "tmdb": "tv/153312"
-    },
-    {
-     "title": "Percy Jackson and the Olympians",
-     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-     "tmdb": "tv/103540"
     }
    ]
   }
