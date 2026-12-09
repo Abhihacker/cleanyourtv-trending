@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "services": [
   {
    "name": "Netflix",
@@ -18,10 +18,10 @@
      "link": "https://www.netflix.com/title/82004845"
     },
     {
-     "title": "Trinity",
-     "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-     "tmdb": "tv/294607",
-     "link": "https://www.netflix.com/title/81696435"
+     "title": "Signal",
+     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+     "tmdb": "tv/64840",
+     "link": "https://www.netflix.com/title/80987077"
     }
    ]
   },
@@ -66,9 +66,10 @@
      "link": "https://www.hotstar.com/in/movies/diary-of-a-wimpy-kid-christmas-the-getaway/1271728684"
     },
     {
-     "title": "Tulsa King",
-     "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-     "tmdb": "tv/153312"
+     "title": "MobLand",
+     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+     "tmdb": "tv/247718",
+     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
     }
    ]
   }
