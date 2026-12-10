@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "services": [
   {
    "name": "Netflix",
@@ -18,10 +18,10 @@
      "link": "https://www.netflix.com/title/82004845"
     },
     {
-     "title": "Signal",
-     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-     "tmdb": "tv/64840",
-     "link": "https://www.netflix.com/title/80987077"
+     "title": "Trinity",
+     "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+     "tmdb": "tv/294607",
+     "link": "https://www.netflix.com/title/81696435"
     }
    ]
   },
@@ -36,16 +36,16 @@
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
     },
     {
+     "title": "Maxton Hall – The World Between Us",
+     "poster": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+     "tmdb": "tv/250670",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4859016b-9b99-4c45-bc30-c2c129422f25"
+    },
+    {
      "title": "Signal",
      "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
      "tmdb": "tv/64840",
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ff60e59-7b3d-4f49-abd0-e8d94cda8959"
-    },
-    {
-     "title": "Blade Runner 2099",
-     "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-     "tmdb": "tv/171802",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0e966bc5-aa69-4ee8-a6e1-ee97f3c1dc5c"
     }
    ]
   },
@@ -53,6 +53,11 @@
    "name": "JioHotstar",
    "pkg": "in.startv.hotstar",
    "items": [
+    {
+     "title": "Only Murders in the Building",
+     "poster": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+     "tmdb": "tv/107113"
+    },
     {
      "title": "Obsession",
      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
@@ -64,12 +69,6 @@
      "poster": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
      "tmdb": "movie/1519780",
      "link": "https://www.hotstar.com/in/movies/diary-of-a-wimpy-kid-christmas-the-getaway/1271728684"
-    },
-    {
-     "title": "MobLand",
-     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-     "tmdb": "tv/247718",
-     "link": "https://www.hotstar.com/in/shows/mobland/1271397631"
     }
    ]
   }
