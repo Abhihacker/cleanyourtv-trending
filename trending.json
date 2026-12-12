@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "services": [
   {
    "name": "Netflix",
@@ -18,10 +18,10 @@
      "link": "https://www.netflix.com/title/82004845"
     },
     {
-     "title": "Signal",
-     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-     "tmdb": "tv/64840",
-     "link": "https://www.netflix.com/title/80987077"
+     "title": "Permafrost",
+     "poster": "/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+     "tmdb": "movie/1625106",
+     "link": "https://www.netflix.com/title/81907559"
     }
    ]
   },
@@ -29,6 +29,12 @@
    "name": "Prime Video",
    "pkg": "com.amazon.amazonvideo.livingroom",
    "items": [
+    {
+     "title": "Dexter: Resurrection",
+     "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+     "tmdb": "tv/259909",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8500885e-a8bf-420a-bb55-eb33708aacee"
+    },
     {
      "title": "The Man with the Bag",
      "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
@@ -40,12 +46,6 @@
      "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
      "tmdb": "tv/64840",
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ff60e59-7b3d-4f49-abd0-e8d94cda8959"
-    },
-    {
-     "title": "Maxton Hall – The World Between Us",
-     "poster": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-     "tmdb": "tv/250670",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4859016b-9b99-4c45-bc30-c2c129422f25"
     }
    ]
   },
@@ -59,14 +59,15 @@
      "tmdb": "tv/153312"
     },
     {
-     "title": "Only Murders in the Building",
-     "poster": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-     "tmdb": "tv/107113"
+     "title": "Percy Jackson and the Olympians",
+     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+     "tmdb": "tv/103540"
     },
     {
-     "title": "The Simpsons",
-     "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-     "tmdb": "tv/456"
+     "title": "The Dog Stars",
+     "poster": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+     "tmdb": "movie/1384216",
+     "link": "https://www.hotstar.com/in/movies/the-dog-stars/1271630349"
     }
    ]
   }
