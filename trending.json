@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "services": [
   {
    "name": "Netflix",
    "pkg": "com.netflix.ninja",
    "items": [
+    {
+     "title": "Bad Day",
+     "poster": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+     "tmdb": "movie/1515392",
+     "link": "https://www.netflix.com/title/81481306"
+    },
     {
      "title": "Spider-Man: Brand New Day",
      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -12,16 +18,10 @@
      "link": "https://www.netflix.com/title/82647423"
     },
     {
-     "title": "The Gallerist",
-     "poster": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-     "tmdb": "movie/1379537",
-     "link": "https://www.netflix.com/title/82004845"
-    },
-    {
-     "title": "Permafrost",
-     "poster": "/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
-     "tmdb": "movie/1625106",
-     "link": "https://www.netflix.com/title/81907559"
+     "title": "Proxies",
+     "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+     "tmdb": "movie/1623160",
+     "link": "https://www.netflix.com/title/82061938"
     }
    ]
   },
@@ -64,10 +64,10 @@
      "tmdb": "tv/103540"
     },
     {
-     "title": "The Dog Stars",
-     "poster": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
-     "tmdb": "movie/1384216",
-     "link": "https://www.hotstar.com/in/movies/the-dog-stars/1271630349"
+     "title": "Obsession",
+     "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+     "tmdb": "movie/1339713",
+     "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
     }
    ]
   }
