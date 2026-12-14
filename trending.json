@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "services": [
   {
    "name": "Netflix",
@@ -12,16 +12,16 @@
      "link": "https://www.netflix.com/title/81481306"
     },
     {
+     "title": "Tantara",
+     "poster": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+     "tmdb": "tv/256726",
+     "link": "https://www.netflix.com/title/81987919"
+    },
+    {
      "title": "Spider-Man: Brand New Day",
      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
      "tmdb": "movie/969681",
      "link": "https://www.netflix.com/title/82647423"
-    },
-    {
-     "title": "Proxies",
-     "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-     "tmdb": "movie/1623160",
-     "link": "https://www.netflix.com/title/82061938"
     }
    ]
   },
@@ -42,10 +42,10 @@
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
     },
     {
-     "title": "Signal",
-     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-     "tmdb": "tv/64840",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ff60e59-7b3d-4f49-abd0-e8d94cda8959"
+     "title": "FROM",
+     "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+     "tmdb": "tv/124364",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f66b0432-18ab-4c75-a357-51f63261567b"
     }
    ]
   },
@@ -54,14 +54,15 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "Tulsa King",
-     "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-     "tmdb": "tv/153312"
-    },
-    {
      "title": "Percy Jackson and the Olympians",
      "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
      "tmdb": "tv/103540"
+    },
+    {
+     "title": "VisionQuest",
+     "poster": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+     "tmdb": "tv/213375",
+     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
     },
     {
      "title": "Obsession",
