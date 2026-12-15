@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "services": [
   {
    "name": "Netflix",
@@ -7,21 +7,21 @@
    "items": [
     {
      "title": "Bad Day",
-     "poster": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+     "poster": "/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
      "tmdb": "movie/1515392",
      "link": "https://www.netflix.com/title/81481306"
-    },
-    {
-     "title": "Tantara",
-     "poster": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-     "tmdb": "tv/256726",
-     "link": "https://www.netflix.com/title/81987919"
     },
     {
      "title": "Spider-Man: Brand New Day",
      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
      "tmdb": "movie/969681",
      "link": "https://www.netflix.com/title/82647423"
+    },
+    {
+     "title": "Proxies",
+     "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+     "tmdb": "movie/1623160",
+     "link": "https://www.netflix.com/title/82061938"
     }
    ]
   },
@@ -29,6 +29,12 @@
    "name": "Prime Video",
    "pkg": "com.amazon.amazonvideo.livingroom",
    "items": [
+    {
+     "title": "Signal",
+     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+     "tmdb": "tv/64840",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6a9a5aae-dd5d-4954-99bd-2b9afa6085e8"
+    },
     {
      "title": "Dexter: Resurrection",
      "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
@@ -40,12 +46,6 @@
      "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
      "tmdb": "movie/1137888",
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
-    },
-    {
-     "title": "FROM",
-     "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-     "tmdb": "tv/124364",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f66b0432-18ab-4c75-a357-51f63261567b"
     }
    ]
   },
@@ -54,21 +54,20 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "Percy Jackson and the Olympians",
-     "poster": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-     "tmdb": "tv/103540"
-    },
-    {
-     "title": "VisionQuest",
-     "poster": "/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-     "tmdb": "tv/213375",
-     "link": "https://www.hotstar.com/in/shows/visionquest/1271652472"
-    },
-    {
      "title": "Obsession",
      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
      "tmdb": "movie/1339713",
      "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
+    },
+    {
+     "title": "Only Murders in the Building",
+     "poster": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+     "tmdb": "tv/107113"
+    },
+    {
+     "title": "Tulsa King",
+     "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+     "tmdb": "tv/153312"
     }
    ]
   }
