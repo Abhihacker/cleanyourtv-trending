@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "services": [
   {
    "name": "Netflix",
@@ -12,16 +12,16 @@
      "link": "https://www.netflix.com/title/82054606"
     },
     {
-     "title": "Ray Gunn",
-     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-     "tmdb": "movie/940009",
-     "link": "https://www.netflix.com/title/81756797"
-    },
-    {
      "title": "Spider-Man: Brand New Day",
      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
      "tmdb": "movie/969681",
      "link": "https://www.netflix.com/title/82647423"
+    },
+    {
+     "title": "Ray Gunn",
+     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+     "tmdb": "movie/940009",
+     "link": "https://www.netflix.com/title/81756797"
     }
    ]
   },
@@ -42,10 +42,9 @@
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f66b0432-18ab-4c75-a357-51f63261567b"
     },
     {
-     "title": "Project Hail Mary",
-     "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-     "tmdb": "movie/687163",
-     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59"
+     "title": "Signal",
+     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+     "tmdb": "tv/64840"
     }
    ]
   },
@@ -54,9 +53,9 @@
    "pkg": "in.startv.hotstar",
    "items": [
     {
-     "title": "Frisco King",
-     "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-     "tmdb": "tv/296244"
+     "title": "Harry Potter",
+     "poster": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+     "tmdb": "tv/224377"
     },
     {
      "title": "Obsession",
@@ -65,9 +64,9 @@
      "link": "https://www.hotstar.com/in/movies/obsession/1271707974"
     },
     {
-     "title": "Tulsa King",
-     "poster": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-     "tmdb": "tv/153312"
+     "title": "Frisco King",
+     "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+     "tmdb": "tv/296244"
     }
    ]
   }
