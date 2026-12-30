@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "services": [
   {
    "name": "Netflix",
@@ -36,15 +36,16 @@
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8500885e-a8bf-420a-bb55-eb33708aacee"
     },
     {
+     "title": "Project Hail Mary",
+     "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+     "tmdb": "movie/687163",
+     "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59"
+    },
+    {
      "title": "FROM",
      "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
      "tmdb": "tv/124364",
      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f66b0432-18ab-4c75-a357-51f63261567b"
-    },
-    {
-     "title": "Signal",
-     "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-     "tmdb": "tv/64840"
     }
    ]
   },
